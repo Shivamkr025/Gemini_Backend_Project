@@ -1,0 +1,117 @@
+:root {
+    --bg: #f6f8fb;
+    --card: #ffffff;
+    --accent: #2b6ef6;
+    --muted: #6b7280;
+    --success: #16a34a;
+}
+
+* {
+    box-sizing: border-box
+}
+
+body {
+    margin: 0;
+    font-family: Inter, system-ui, Segoe UI, Arial;
+    background: var(--bg);
+    color: #111827;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.container {
+    max-width: 760px;
+    margin: 48px auto;
+    background: var(--card);
+    border-radius: 10px;
+    padding: 24px;
+    box-shadow: 0 6px 18px rgba(16, 24, 40, 0.06);
+}
+
+h1 {
+    margin: 0 0 18px 0;
+    font-size: 1.6rem;
+    color: #0f172a;
+}
+
+.ask-form {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.ask-form input {
+    flex: 1;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid #e6e9ef;
+    font-size: 1rem;
+}
+
+.ask-form button {
+    background: var(--accent);
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.ask-form button:active {
+    transform: translateY(1px)
+}
+
+.status {
+    min-height: 20px;
+    margin-bottom: 12px;
+    color: var(--muted);
+    font-size: 0.95rem;
+}
+
+.history {
+    display: flex;
+    flex-direction: column-reverse;
+    /* newest on top */
+    gap: 10px;
+    max-height: 420px;
+    overflow: auto;
+    padding: 8px;
+    border-top: 1px dashed #eef2ff;
+    padding-top: 16px;
+}
+
+.message {
+    max-width: 86%;
+    padding: 12px 14px;
+    border-radius: 10px;
+    line-height: 1.4;
+    box-shadow: 0 2px 8px rgba(2, 6, 23, 0.04);
+    word-break: break-word;
+}
+
+.message.user {
+    align-self: flex-end;
+    background: #eef2ff;
+    border: 1px solid rgba(43, 110, 246, 0.12);
+}
+
+.message.assistant {
+    align-self: flex-start;
+    background: #fff7ed;
+    border: 1px solid rgba(245, 158, 11, 0.08);
+}
+
+.message.error {
+    align-self: center;
+    background: #fff1f2;
+    border: 1px solid rgba(239, 68, 68, 0.08);
+    color: #b91c1c;
+}
+
+.footer-note {
+    margin-top: 18px;
+    color: var(--muted);
+    font-size: 0.85rem;
+    text-align: center;
+}

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Ask Gemini</title>
+    <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+    <main class="container">
+        <h1>Ask Gemini</h1>
+
+        <form id="askForm" class="ask-form" autocomplete="off">
+            <input id="questionInput" type="text" placeholder="Type your question here..." required />
+            <button type="submit">Ask</button>
+        </form>
+
+        <div id="status" class="status" aria-live="polite"></div>
+
+        <section id="history" class="history" aria-label="Conversation history">
+            <!-- messages appear here -->
+        </section>
+
+        <footer class="footer-note">
+            Powered by your backend → Gemini (API key kept on server)
+        </footer>
+    </main>
+
+    <script src="./script.js"></script>
+    <!-- Add this in your HTML <head> to include marked.js for Markdown parsing -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+</body>
+
+</html>
