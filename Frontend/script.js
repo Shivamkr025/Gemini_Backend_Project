@@ -67,6 +67,7 @@ form.addEventListener('submit', async (e) => {
         const data = await res.json();
         const answer = data?.answer ?? 'No answer returned';
         addMessage('assistant', answer);
+        console.log(answer);
     } catch (err) {
         console.error(err);
         addMessage('error', `Request failed: ${err.message || err}`);

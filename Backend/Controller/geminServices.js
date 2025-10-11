@@ -3,7 +3,7 @@ import dotenv from "dotenv";
 dotenv.config();
 
 const GEMINI_API_URL =
-    "https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent";
+    "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent"; // or gemini-pro
 
 const headers = {
     "Content-Type": "application/json",
@@ -24,7 +24,6 @@ export const getGeminiAnswer = async (question) => {
             },
             { headers }
         );
-
         return (
             response.data?.candidates?.[0]?.content?.parts?.[0]?.text ||
             "No answer found"

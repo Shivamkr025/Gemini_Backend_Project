@@ -3,9 +3,11 @@ import dotenv from "dotenv";
 import cors from "cors";
 import geminiRouter from "./router/geminiRouter.js";
 
+// Load environment variables from .env file
 dotenv.config();
 const app = express();
 const PORT = process.env.PORT || 5051;
+
 
 // ✅ enable CORS for frontend (React / other port)
 app.use(

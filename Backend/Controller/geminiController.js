@@ -1,5 +1,6 @@
 import { getGeminiAnswer } from "./geminServices.js";
 
+// Controller to handle asking a question to Gemini
 export const askGemini = async (req, res) => {
     try {
         const { question } = req.body;
